@@ -1,24 +1,22 @@
-# Environment
 .env
 
-# Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 
-# SQLite database
 *.db
 *.sqlite
 *.sqlite3
 
-# IDE
-.vscode/
-.idea/
-
-# Logs
+data/*.csv
+logs/
 *.log
 
-# OS
+.pytest_cache/
+.ruff_cache/
+
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
